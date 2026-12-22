@@ -1,0 +1,11 @@
+Package: com.qn.swaptheisland
+Name: SwapTheIsland
+Depends: mobilesubstrate, firmware (>= 16.0)
+Conflicts: com.qn.islandflip
+Replaces: com.qn.islandflip
+Version: 0.0.1
+Architecture: iphoneos-arm
+Description: Swaps tap and hold on the Dynamic Island for the Now Playing and Timer elements: tap expands, hold opens the app
+Maintainer: Qn <qnblackcat@gmail.com>
+Author: Qn <qnblackcat@gmail.com>
+Section: Tweaks
